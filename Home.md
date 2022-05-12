@@ -1,0 +1,3 @@
+Why am I even creating this wiki...
+
+Also hi, welcome to **fcolors** wiki!
